@@ -161,7 +161,7 @@ class _HomePageState extends State<HomePage> with TickerProviderStateMixin {
                           gradient: LinearGradient(
                             begin: Alignment.topLeft,
                             end: Alignment.bottomRight,
-                            colors: [Colors.blue, Colors.yellow],
+                            colors: [Colors.red, Colors.green],
                           ),
                         ),
                       ),
@@ -188,7 +188,7 @@ class Ball extends StatelessWidget {
       decoration: BoxDecoration(
         gradient: RadialGradient(
           center: Alignment(-0.3, -0.3),
-          colors: [Colors.white, const Color.fromARGB(255, 50, 193, 24)],
+          colors: [Colors.white, const Color.fromARGB(255, 242, 82, 29)],
         ),
         shape: BoxShape.circle,
       ),
